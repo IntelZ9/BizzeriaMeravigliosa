@@ -1,0 +1,9 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# dipendenze / build (non usati in questo template, ma utili)
+node_modules/
+dist/
