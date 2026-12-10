@@ -52,7 +52,7 @@ main {
 .item img {
     width: 72px;
     height: 72px;
-    object-fit: cover;
+    object-fit: fill;
     border-radius: 8px;
     background: #f0ece6;
     flex-shrink: 0;
