@@ -1,58 +1,44 @@
-# BizzeriaMeravigliosa
+# BizzeriaMeravigliosa 🍕
 
-Progetto didattico di sviluppo collaborativo con **Git / GitHub**.
+Applicazione web didattica per una pizzeria, realizzata in gruppo con **Git / GitHub** seguendo il **GitHub Flow**.
 
-Applicazione web per una pizzeria: un unico file `index.html` contiene tre sezioni
-(Pizze, Dolci, Bevande) che verranno completate in condivisione dagli sviluppatori.
+## Il progetto
 
-## Ruoli e compiti
+Un unico file `index.html` contiene il menù, diviso in sezioni: **Pizze, Dolci, Bevande, Birre**.
+Ogni sviluppatore ha lavorato su un branch dedicato; il PM ha revisionato e integrato i contributi su `main` tramite merge.
 
-Ogni sviluppatore deve aggiungere **due portate** nel proprio menù:
+## Team e ruoli
 
-- **Sviluppatore A** → menù **Pizze**
-- **Sviluppatore B** → menù **Dolci**
-- **Sviluppatore C** → menù **Bevande**
+| Ruolo | Compito | Branch |
+|---|---|---|
+| **PM** | crea il repo, gestisce merge e versione pubblicabile | `main` |
+| **Sviluppatore A** | menù Pizze | `menuPizza` |
+| **Sviluppatore B** | menù Dolci | `menuDolci` |
+| **Sviluppatore C** | menù Bevande | `menuBibite` |
 
-## Regole del GitHub Flow
+## Flusso di lavoro (GitHub Flow)
 
-1. `main` (o `master`) è sempre pubblicabile (*deployable*).
-2. Ogni sviluppatore lavora su un **branch descrittivo** (`menuPizza`, `menuDolci`, `menuBibite`).
-3. Push frequente sul proprio branch (*push to named branches constantly*).
-4. Aprire una **Pull Request** quando il lavoro è pronto per la revisione del PM.
+1. `main` è sempre pubblicabile (*deployable*).
+2. Ogni sviluppatore lavora su un **branch descrittivo**.
+3. Push frequente sul proprio branch.
+4. **Pull Request** per la revisione del PM, che esegue il merge.
 
-Il PM revisiona, richiede eventuali correzioni e infine esegue il **merge** su `main`.
-
-## Struttura del progetto
+## Struttura
 
 ```
-BizzeriaMeravigliosa/
-├── index.html      # file condiviso: contiene i 3 <div> da completare
-├── css/
-│   └── style.css   # stile del template
-├── img/            # immagini dei piatti (da aggiungere)
-└── README.md
+index.html      # menù (file condiviso)
+css/style.css   # stile del template
+img/            # immagini dei piatti
 ```
 
-## Come lavorare (per gli sviluppatori)
+## Comandi principali
 
 ```bash
-# 1. clonare / allinearsi
-git clone <url-del-repository>
-cd BizzeriaMeravigliosa
-
-# 2. configurare l'identità
-git config user.name  "Nome Cognome"
-git config user.email "email@esempio.it"
-
-# 3. creare il proprio branch descrittivo
-git checkout -b menuPizza     # A
-git checkout -b menuDolci     # B
-git checkout -b menuBibite    # C
-
-# 4. lavorare, poi
-git add -A
-git commit -m "svi-A: aggiunto 1° item menu pizze"
-git push origin menuPizza
-
-# 5. aprire una Pull Request verso main
+git checkout -b menuPizza            # crea il branch
+git add -A && git commit -m "..."    # salva le modifiche
+git push origin menuPizza            # pubblica il branch
 ```
+
+## Crediti
+
+Immagini dei piatti da [Wikimedia Commons](https://commons.wikimedia.org) (licenze CC0 / Public domain / CC BY).
