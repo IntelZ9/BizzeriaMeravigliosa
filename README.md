@@ -12,7 +12,7 @@ Ogni sviluppatore ha lavorato su un branch dedicato; il PM ha revisionato e inte
 | Ruolo | Compito | Branch |
 |---|---|---|
 | **PM** Tudorache | crea il repo, gestisce struttura HTML, CSS | `main` |
-| **Sviluppatore A & B** Triolo & Cifala | Stile & Grafica CSS, Menu Pizze | `menuPizza` |
+| **Sviluppatore A & B** Triolo & Cifalà | Stile & Grafica CSS, Menu Pizze | `menuPizza` |
 | **Sviluppatore C & D** Santiago & Casale | menù Dolci & Bevande | `menuDolci, menuBevande` |
 
 
