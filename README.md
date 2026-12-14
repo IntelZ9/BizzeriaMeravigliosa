@@ -4,7 +4,7 @@ Applicazione web didattica per una pizzeria, realizzata in gruppo con **Git / Gi
 
 ## Il progetto
 
-Un unico file `index.html` contiene il menù, diviso in sezioni: **Pizze, Dolci, Bevande, Birre**.
+Un unico sito HTML contenente il menù, diviso in sezioni: **Pizze, Dolci, Bevande, Birre**.
 Ogni sviluppatore ha lavorato su un branch dedicato; il PM ha revisionato e integrato i contributi su `main` tramite merge.
 
 ## Team e ruoli
