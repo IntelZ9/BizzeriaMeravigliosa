@@ -1,6 +1,6 @@
 # BizzeriaMeravigliosa 🍕
 
-Applicazione web didattica per una pizzeria, realizzata in gruppo con **Git / GitHub** seguendo il **GitHub Flow**.
+Applicazione web didattica per una pizzeria
 
 ## Il progetto
 
