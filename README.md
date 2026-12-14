@@ -11,17 +11,10 @@ Ogni sviluppatore ha lavorato su un branch dedicato; il PM ha revisionato e inte
 
 | Ruolo | Compito | Branch |
 |---|---|---|
-| **PM** | crea il repo, gestisce merge e versione pubblicabile | `main` |
-| **Sviluppatore A** | menù Pizze | `menuPizza` |
-| **Sviluppatore B** | menù Dolci | `menuDolci` |
-| **Sviluppatore C** | menù Bevande | `menuBibite` |
+| **PM** Tudorache | crea il repo, gestisce struttura HTML, CSS | `main` |
+| **Sviluppatore A & B** Triolo & Cifala | Stile & Grafica CSS, Menu Pizze | `menuPizza` |
+| **Sviluppatore C & D** | menù Dolci & Bevande | `menuDolci` |
 
-## Flusso di lavoro (GitHub Flow)
-
-1. `main` è sempre pubblicabile (*deployable*).
-2. Ogni sviluppatore lavora su un **branch descrittivo**.
-3. Push frequente sul proprio branch.
-4. **Pull Request** per la revisione del PM, che esegue il merge.
 
 ## Struttura
 
@@ -41,4 +34,4 @@ git push origin menuPizza            # pubblica il branch
 
 ## Crediti
 
-Immagini dei piatti da [Wikimedia Commons](https://commons.wikimedia.org) (licenze CC0 / Public domain / CC BY).
+Immagini dei piatti da [Wikimedia Commons](https://commons.wikimedia.org) e Google Images
